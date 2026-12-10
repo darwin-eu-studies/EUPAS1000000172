@@ -1,0 +1,2816 @@
+{
+  "items": [
+    {
+      "concept": {
+        "CONCEPT_ID": 1314273,
+        "CONCEPT_NAME": "rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "121191",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 0,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803632,
+        "CONCEPT_NAME": "(90)YFC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3071",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805644,
+        "CONCEPT_NAME": "(90)YFC, then allo HSCT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19726",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804607,
+        "CONCEPT_NAME": "Alemtuzumab and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12485",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804372,
+        "CONCEPT_NAME": "BASIC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10587",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806096,
+        "CONCEPT_NAME": "BDR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24788",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804570,
+        "CONCEPT_NAME": "Bendamustine and Rituximab (BR)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "11825",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804596,
+        "CONCEPT_NAME": "RCC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12188",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804601,
+        "CONCEPT_NAME": "Bendamustine and Rituximab (BR) and Ibrutinib",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12331",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805064,
+        "CONCEPT_NAME": "RICER",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16369",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806088,
+        "CONCEPT_NAME": "RiPAD plus C",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24618",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542374,
+        "CONCEPT_NAME": "Rituximab and hyaluronidase monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "48078",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1568592000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803432,
+        "CONCEPT_NAME": "Rituximab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "810",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806098,
+        "CONCEPT_NAME": "RT-PEPC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24850",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35807171,
+        "CONCEPT_NAME": "RVR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "38664",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805755,
+        "CONCEPT_NAME": "SC-EPOCH-RR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21156",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806099,
+        "CONCEPT_NAME": "Temsirolimus and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24857",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35807169,
+        "CONCEPT_NAME": "Thalidomide and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "38567",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805916,
+        "CONCEPT_NAME": "TT4",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23874",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805084,
+        "CONCEPT_NAME": "TTR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16648",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806092,
+        "CONCEPT_NAME": "VcR-CVAD",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24632",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804605,
+        "CONCEPT_NAME": "Venetoclax and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12459",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805650,
+        "CONCEPT_NAME": "Vorinostat and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19705",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806082,
+        "CONCEPT_NAME": "VR-CAP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24552",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805116,
+        "CONCEPT_NAME": "VR-CHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "17199",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805651,
+        "CONCEPT_NAME": "VR-CP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19712",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804016,
+        "CONCEPT_NAME": "Z-BEAM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4287",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804602,
+        "CONCEPT_NAME": "Bendamustine and Rituximab (BR) and Idelalisib",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12338",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35101649,
+        "CONCEPT_NAME": "Bendamustine and Rituximab (BR) and Polatuzumab vedotin",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "36282",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1563753600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806095,
+        "CONCEPT_NAME": "BeRT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24781",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805645,
+        "CONCEPT_NAME": "Bevacizumab and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19463",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803617,
+        "CONCEPT_NAME": "BFR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2898",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806101,
+        "CONCEPT_NAME": "BFR, then allo HSCT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24865",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805642,
+        "CONCEPT_NAME": "Bortezomib and Rituximab (VR)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19370",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524830,
+        "CONCEPT_NAME": "BR/RC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "13770",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1667692800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805646,
+        "CONCEPT_NAME": "BVR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19627",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804373,
+        "CONCEPT_NAME": "CALGB 10-002 regimen",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10594",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35807167,
+        "CONCEPT_NAME": "CaRD",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "38490",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804587,
+        "CONCEPT_NAME": "CFAR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12105",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804574,
+        "CONCEPT_NAME": "Chlorambucil and Rituximab (RClb)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "11885",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805757,
+        "CONCEPT_NAME": "Cladribine and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21218",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905638,
+        "CONCEPT_NAME": "Copanlisib and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "31277",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1622678400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804043,
+        "CONCEPT_NAME": "Cyclophosphamide, Daunorubicin, L-Asparaginase, Vincristine, Prednisone, Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4418",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805733,
+        "CONCEPT_NAME": "Cyclosporine, Corticosteroids, Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21048",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804044,
+        "CONCEPT_NAME": "Cytarabine, Idarubicin, Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4419",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804412,
+        "CONCEPT_NAME": "Cytarabine, Methotrexate, Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10876",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804378,
+        "CONCEPT_NAME": "DA-R-EPOCH",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10625",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805913,
+        "CONCEPT_NAME": "Dexamethasone and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23852",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525124,
+        "CONCEPT_NAME": "DFCR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "65803",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35807168,
+        "CONCEPT_NAME": "DRC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "38503",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806086,
+        "CONCEPT_NAME": "EAR and G-CSF",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24605",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805076,
+        "CONCEPT_NAME": "Everolimus and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16492",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803621,
+        "CONCEPT_NAME": "FCR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2937",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542359,
+        "CONCEPT_NAME": "FCR (Rituximab and hyaluronidase)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "47670",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1568592000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805652,
+        "CONCEPT_NAME": "FCR, then allo HSCT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19719",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804624,
+        "CONCEPT_NAME": "Fludarabine and Rituximab (FR)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12782",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803625,
+        "CONCEPT_NAME": "Fludarabine, Busulfan, ATG, Ibritumomab tiuxetan",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3015",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805071,
+        "CONCEPT_NAME": "Fludarabine, Busulfan, ATG, Ibritumomab tiuxetan, then allo HSCT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16389",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805833,
+        "CONCEPT_NAME": "GCD-R",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23208",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805834,
+        "CONCEPT_NAME": "Gemcitabine and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23215",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804379,
+        "CONCEPT_NAME": "GMALL-R",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10632",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804589,
+        "CONCEPT_NAME": "HDMP-R",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12113",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805030,
+        "CONCEPT_NAME": "Ibritumomab tiuxetan protocol",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "15943",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804612,
+        "CONCEPT_NAME": "Ibrutinib and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12543",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804590,
+        "CONCEPT_NAME": "Idelalisib and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12120",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524941,
+        "CONCEPT_NAME": "IDR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "34262",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1641340800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525139,
+        "CONCEPT_NAME": "iFCR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "67465",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804591,
+        "CONCEPT_NAME": "Lenalidomide and Rituximab (R2)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12127",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805648,
+        "CONCEPT_NAME": "Lenalidomide, Dexamethasone, Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19665",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804413,
+        "CONCEPT_NAME": "MATRix",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10883",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806083,
+        "CONCEPT_NAME": "maxi-R-CHOP/R-HiDAC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24592",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804420,
+        "CONCEPT_NAME": "Methotrexate and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10936",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804422,
+        "CONCEPT_NAME": "MT-R",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10962",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804424,
+        "CONCEPT_NAME": "Nordic Regimen, older patients",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10976",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804425,
+        "CONCEPT_NAME": "Nordic Regimen, younger patients",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10983",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804615,
+        "CONCEPT_NAME": "OFAR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12620",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805079,
+        "CONCEPT_NAME": "Panobinostat and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16587",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804595,
+        "CONCEPT_NAME": "PCR",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12169",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912055,
+        "CONCEPT_NAME": "Pixantrone and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "18271",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1599177600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525062,
+        "CONCEPT_NAME": "Pola-R-CHP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59028",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1648425600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542384,
+        "CONCEPT_NAME": "Prednisolone and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "48305",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1570320000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542385,
+        "CONCEPT_NAME": "Prednisone and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "48306",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1570320000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806664,
+        "CONCEPT_NAME": "R, then CHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "33649",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805027,
+        "CONCEPT_NAME": "R-ACVBP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "15863",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804616,
+        "CONCEPT_NAME": "R-BAC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12633",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905811,
+        "CONCEPT_NAME": "R-BEACOPP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "76165",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804012,
+        "CONCEPT_NAME": "R-BEAM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4251",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805037,
+        "CONCEPT_NAME": "R-BL",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16128",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805038,
+        "CONCEPT_NAME": "R-CDOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16135",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805032,
+        "CONCEPT_NAME": "R-CEOP (Etoposide)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16155",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525164,
+        "CONCEPT_NAME": "R-CEOP70",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "70111",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525165,
+        "CONCEPT_NAME": "R-CEOP90",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "70112",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805039,
+        "CONCEPT_NAME": "R-CEOP90 (Epirubicin, Prednisolone)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16148",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805040,
+        "CONCEPT_NAME": "R-CHMP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16157",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804406,
+        "CONCEPT_NAME": "R-CHOEP-14",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10846",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805028,
+        "CONCEPT_NAME": "R-CHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "15921",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35102014,
+        "CONCEPT_NAME": "R-CHOP (Prednisolone)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3383",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1566864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35102013,
+        "CONCEPT_NAME": "R-CHOP (Rituximab and hyaluronidase)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3414",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1566864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805031,
+        "CONCEPT_NAME": "R-CHOP-14",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16066",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35102012,
+        "CONCEPT_NAME": "R-CHOP-14 (Prednisolone)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3428",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1566864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542373,
+        "CONCEPT_NAME": "R-CHOP-14 (Rituximab and hyaluronidase)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "48062",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1568592000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806080,
+        "CONCEPT_NAME": "R-CHOP/R-DHAP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24516",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805636,
+        "CONCEPT_NAME": "R-CHVP plus I",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19212",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805641,
+        "CONCEPT_NAME": "R-CMD",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19363",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804380,
+        "CONCEPT_NAME": "R-CODOX-M",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10639",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804382,
+        "CONCEPT_NAME": "R-CODOX-M (Pegylated liposomal doxorubicin substituted)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10648",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804381,
+        "CONCEPT_NAME": "R-CODOX-M/R-IVAC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10647",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804383,
+        "CONCEPT_NAME": "R-CODOX-M/R-IVAC (Pegylated liposomal doxorubicin substituted)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10655",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804371,
+        "CONCEPT_NAME": "R-COPADM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10542",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806665,
+        "CONCEPT_NAME": "R-CP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "33650",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805081,
+        "CONCEPT_NAME": "R-CVEP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16603",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805630,
+        "CONCEPT_NAME": "R-CVP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19046",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805054,
+        "CONCEPT_NAME": "R-DexaBEAM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16296",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806077,
+        "CONCEPT_NAME": "R-DHAC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24453",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805057,
+        "CONCEPT_NAME": "R-DHAOx",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16299",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805058,
+        "CONCEPT_NAME": "R-DHAP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16306",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805059,
+        "CONCEPT_NAME": "R-DHAP/R-VIM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16314",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805060,
+        "CONCEPT_NAME": "R-EPOCH",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16321",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805754,
+        "CONCEPT_NAME": "R-EPOCH, dose-escalated",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21148",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805061,
+        "CONCEPT_NAME": "R-ESHAP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16328",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804600,
+        "CONCEPT_NAME": "R-FCM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "12266",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805638,
+        "CONCEPT_NAME": "R-FM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19236",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805639,
+        "CONCEPT_NAME": "R-FND",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "19243",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805041,
+        "CONCEPT_NAME": "R-GCVP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16164",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805062,
+        "CONCEPT_NAME": "R-GDP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16336",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805082,
+        "CONCEPT_NAME": "R-GemOx",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16610",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806078,
+        "CONCEPT_NAME": "R-HiDAC",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24456",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804051,
+        "CONCEPT_NAME": "R-Hyper-CVAD/R-MA",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4573",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805063,
+        "CONCEPT_NAME": "R-ICE",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16343",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805043,
+        "CONCEPT_NAME": "R-IFE",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16173",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805083,
+        "CONCEPT_NAME": "R-INO",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16629",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806085,
+        "CONCEPT_NAME": "R-M-CHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24604",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806087,
+        "CONCEPT_NAME": "R-MACLO/R-IVAM",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24606",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804426,
+        "CONCEPT_NAME": "R-MCP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10984",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35102011,
+        "CONCEPT_NAME": "R-MCP (CCNU)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3433",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1566864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905805,
+        "CONCEPT_NAME": "R-MegaCHOEP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "75964",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805042,
+        "CONCEPT_NAME": "R-MegaCHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16171",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805033,
+        "CONCEPT_NAME": "R-MegaCHOP-14",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16106",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805034,
+        "CONCEPT_NAME": "R-miniCEOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16107",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805044,
+        "CONCEPT_NAME": "R-miniCHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16179",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905781,
+        "CONCEPT_NAME": "R-miniCHOP (Rituximab and hyaluronidase)",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "65078",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1630886400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804427,
+        "CONCEPT_NAME": "R-MP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10991",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804429,
+        "CONCEPT_NAME": "R-MPV",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "10999",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805065,
+        "CONCEPT_NAME": "R-NIMP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16376",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804013,
+        "CONCEPT_NAME": "R-TBI/Cy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4271",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806089,
+        "CONCEPT_NAME": "R-VAD plus C",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24625",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805045,
+        "CONCEPT_NAME": "R2-CHOP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16187",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805810,
+        "CONCEPT_NAME": "RABVD",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "22633",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    }
+  ]
+}

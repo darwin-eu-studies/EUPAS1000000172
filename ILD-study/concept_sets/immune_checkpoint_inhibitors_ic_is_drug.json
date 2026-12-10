@@ -1,0 +1,1581 @@
+{
+  "items": [
+    {
+      "concept": {
+        "CONCEPT_ID": 42629079,
+        "CONCEPT_NAME": "atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1792776",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1465171200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1593273,
+        "CONCEPT_NAME": "avelumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1875534",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1502064000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35200783,
+        "CONCEPT_NAME": "cemiplimab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2058826",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1543795200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1536789,
+        "CONCEPT_NAME": "dostarlimab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2539967",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1627862400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1594034,
+        "CONCEPT_NAME": "durvalumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1919503",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1502064000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 40238188,
+        "CONCEPT_NAME": "ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1094833",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1304208000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 45892628,
+        "CONCEPT_NAME": "nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1597876",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1425254400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 45775965,
+        "CONCEPT_NAME": "pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "1547545",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1417392000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 741851,
+        "CONCEPT_NAME": "tremelimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2619313",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1672704000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806407,
+        "CONCEPT_NAME": "ABCP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "29978",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 911936,
+        "CONCEPT_NAME": "AC and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2975",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1599177600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 911939,
+        "CONCEPT_NAME": "ACP",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3328",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1583884800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806408,
+        "CONCEPT_NAME": "Atezolizumab and Bevacizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "29980",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804138,
+        "CONCEPT_NAME": "Atezolizumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "5450",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804159,
+        "CONCEPT_NAME": "Avelumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "5626",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806900,
+        "CONCEPT_NAME": "Axitinib and Avelumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "35414",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35101813,
+        "CONCEPT_NAME": "Axitinib and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "17145",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1563753600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805828,
+        "CONCEPT_NAME": "Brentuximab vedotin and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23154",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912132,
+        "CONCEPT_NAME": "Cabozantinib and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "32918",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1611446400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525081,
+        "CONCEPT_NAME": "Capecitabine and Cisplatin (CX) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "60796",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905656,
+        "CONCEPT_NAME": "CapeOx and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "32952",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525066,
+        "CONCEPT_NAME": "CapeOx, Pembrolizumab, Trastuzumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59473",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806941,
+        "CONCEPT_NAME": "Carboplatin and Etoposide (CE) and Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "36179",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542396,
+        "CONCEPT_NAME": "Carboplatin and Etoposide (CE) and Durvalumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "49859",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1576972800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912255,
+        "CONCEPT_NAME": "Carboplatin and Etoposide (CE) and Ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "76674",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905606,
+        "CONCEPT_NAME": "Carboplatin and Etoposide (CE) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "14166",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1615507200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912082,
+        "CONCEPT_NAME": "Carboplatin and Gemcitabine (GCb) and Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "20332",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1607299200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905657,
+        "CONCEPT_NAME": "Carboplatin and Gemcitabine (GCb) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "33026",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806402,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP) and Ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "29571",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905588,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP) and Ipilimumab, Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2822",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1614124800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525068,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP) and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59546",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806415,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "30172",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524904,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP), Bevacizumab, Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "26720",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1641340800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525082,
+        "CONCEPT_NAME": "Carboplatin and Paclitaxel (CP), Bevacizumab, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "60810",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525083,
+        "CONCEPT_NAME": "Carboplatin, Fluorouracil, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "60811",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35101611,
+        "CONCEPT_NAME": "Carboplatin, nab-Paclitaxel, Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "43119",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1563753600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806414,
+        "CONCEPT_NAME": "Carboplatin, nab-Paclitaxel, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "30166",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905660,
+        "CONCEPT_NAME": "Carboplatin, Pemetrexed, Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "33152",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905589,
+        "CONCEPT_NAME": "Carboplatin, Pemetrexed, Ipilimumab, Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "2834",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1614124800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806403,
+        "CONCEPT_NAME": "Carboplatin, Pemetrexed, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "29572",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804822,
+        "CONCEPT_NAME": "Cemiplimab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "15636",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525117,
+        "CONCEPT_NAME": "Cisplatin and Docetaxel (DC) and Durvalumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "65363",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525072,
+        "CONCEPT_NAME": "Cisplatin and Docetaxel (DC) and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59980",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542398,
+        "CONCEPT_NAME": "Cisplatin and Etoposide (EP) and Durvalumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "49885",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1576972800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905611,
+        "CONCEPT_NAME": "Cisplatin and Etoposide (EP) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "16429",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1615507200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905707,
+        "CONCEPT_NAME": "Cisplatin and Fluorouracil (CF) and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59044",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1623369600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912138,
+        "CONCEPT_NAME": "Cisplatin and Fluorouracil (CF) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "33004",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1611446400000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912081,
+        "CONCEPT_NAME": "Cisplatin and Gemcitabine (GC) and Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "20326",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1607299200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524839,
+        "CONCEPT_NAME": "Cisplatin and Gemcitabine (GC) and Durvalumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "15243",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1667692800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525074,
+        "CONCEPT_NAME": "Cisplatin and Gemcitabine (GC) and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59984",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525075,
+        "CONCEPT_NAME": "Cisplatin and Vinorelbine (CVb) and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59989",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905663,
+        "CONCEPT_NAME": "Cisplatin, Avelumab, RT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "34038",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525119,
+        "CONCEPT_NAME": "Cisplatin, Paclitaxel, Bevacizumab, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "65366",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525120,
+        "CONCEPT_NAME": "Cisplatin, Paclitaxel, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "65367",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1638921600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905664,
+        "CONCEPT_NAME": "Cisplatin, Pemetrexed, Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "34079",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905591,
+        "CONCEPT_NAME": "Cisplatin, Pemetrexed, Ipilimumab, Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "4282",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1614124800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525078,
+        "CONCEPT_NAME": "Cisplatin, Pemetrexed, Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "60005",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1656201600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806412,
+        "CONCEPT_NAME": "Cisplatin, Pemetrexed, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "30151",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 911992,
+        "CONCEPT_NAME": "Cobimetinib, Vemurafenib, Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "6053",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1599177600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 911996,
+        "CONCEPT_NAME": "Cyclophosphamide and Epirubicin (EC) and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "7628",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1599177600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806129,
+        "CONCEPT_NAME": "Dacarbazine and Ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "25582",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912064,
+        "CONCEPT_NAME": "ddAC and Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "18685",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1607299200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524870,
+        "CONCEPT_NAME": "Docetaxel and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "17644",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1667692800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905669,
+        "CONCEPT_NAME": "Dostarlimab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "34981",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 911995,
+        "CONCEPT_NAME": "Durvalumab and Tremelimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "7161",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1599177600000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804164,
+        "CONCEPT_NAME": "Durvalumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "5679",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912156,
+        "CONCEPT_NAME": "EP and Ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "49960",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1576972800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804435,
+        "CONCEPT_NAME": "Ipilimumab and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "11084",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806860,
+        "CONCEPT_NAME": "Ipilimumab and RT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "34810",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806118,
+        "CONCEPT_NAME": "Ipilimumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "25149",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806133,
+        "CONCEPT_NAME": "Ipilimumab, then Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "25731",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 42542382,
+        "CONCEPT_NAME": "Lenvatinib and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "48278",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1570320000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905711,
+        "CONCEPT_NAME": "mFOLFOX6 and Nivolumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "59255",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1620864000000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1525141,
+        "CONCEPT_NAME": "mFOLFOX6 and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "67654",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1662595200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804321,
+        "CONCEPT_NAME": "nab-Paclitaxel and Atezolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "9908",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905721,
+        "CONCEPT_NAME": "nab-Paclitaxel and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "60940",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1614124800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803677,
+        "CONCEPT_NAME": "Nivolumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3192",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806134,
+        "CONCEPT_NAME": "Nivolumab, then Ipilimumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "25744",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 905722,
+        "CONCEPT_NAME": "Paclitaxel and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "61056",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1614124800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 912158,
+        "CONCEPT_NAME": "PD and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "50300",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1576972800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803678,
+        "CONCEPT_NAME": "Pembrolizumab monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3199",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806404,
+        "CONCEPT_NAME": "Pemetrexed and Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "29575",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806355,
+        "CONCEPT_NAME": "Pomalidomide, Dexamethasone, Pembrolizumab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "28154",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    }
+  ]
+}

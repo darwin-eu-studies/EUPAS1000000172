@@ -1,0 +1,289 @@
+{
+  "items": [
+    {
+      "concept": {
+        "CONCEPT_ID": 36851551,
+        "CONCEPT_NAME": "RIDAFOROLIMUS",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "OMOP5169167",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm Extension",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 0,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 19034726,
+        "CONCEPT_NAME": "sirolimus",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "35302",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 0,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803737,
+        "CONCEPT_NAME": "ATG (Horse), Cyclosporine, Sirolimus",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3634",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806095,
+        "CONCEPT_NAME": "BeRT",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24781",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35101516,
+        "CONCEPT_NAME": "Cyclosporine, Mycophenolate mofetil, Sirolimus",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "46344",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1564876800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805734,
+        "CONCEPT_NAME": "Cyclosporine, Sirolimus, Prednisone",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21055",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 1524960,
+        "CONCEPT_NAME": "nab-Sirolimus monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "36351",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1641340800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805322,
+        "CONCEPT_NAME": "Sirolimus and Prednisone",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "17796",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805863,
+        "CONCEPT_NAME": "Sirolimus and Vorinostat",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "23684",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35803995,
+        "CONCEPT_NAME": "Sirolimus monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "3941",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35805735,
+        "CONCEPT_NAME": "Sirolimus, Tacrolimus, Prednisone",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "21069",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35806099,
+        "CONCEPT_NAME": "Temsirolimus and Rituximab",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "24857",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 35804432,
+        "CONCEPT_NAME": "Temsirolimus monotherapy",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "11051",
+        "DOMAIN_ID": "Regimen",
+        "VOCABULARY_ID": "HemOnc",
+        "CONCEPT_CLASS_ID": "Regimen",
+        "VALID_START_DATE": 1558915200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": true,
+      "includeDescendants": false,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 19092845,
+        "CONCEPT_NAME": "temsirolimus",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "657797",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1185667200000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    },
+    {
+      "concept": {
+        "CONCEPT_ID": 19011440,
+        "CONCEPT_NAME": "everolimus",
+        "STANDARD_CONCEPT": "S",
+        "STANDARD_CONCEPT_CAPTION": "Standard",
+        "INVALID_REASON": "V",
+        "INVALID_REASON_CAPTION": "Valid",
+        "CONCEPT_CODE": "141704",
+        "DOMAIN_ID": "Drug",
+        "VOCABULARY_ID": "RxNorm",
+        "CONCEPT_CLASS_ID": "Ingredient",
+        "VALID_START_DATE": 1241308800000,
+        "VALID_END_DATE": 4102358400000
+      },
+      "isExcluded": false,
+      "includeDescendants": true,
+      "includeMapped": false
+    }
+  ]
+}
